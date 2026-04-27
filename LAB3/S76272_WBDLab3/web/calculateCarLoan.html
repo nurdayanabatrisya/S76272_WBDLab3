@@ -1,0 +1,29 @@
+
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Car Loan Input</title>
+    </head>
+    <body>
+        <h2>Car Loan Interest Calculator</h2>
+        <form action="processCalculateCarLoan.jsp" method="get">
+            <fieldset>
+                <legend>Car Loan Details</legend>
+                <p>
+                    <label>Loan Amount (RM):</label>
+                    <input type="text" name="loanAmount" required>
+                </p>
+                <p>
+                    <label>Loan Period (Years):</label>
+                    <input type="number" name="loanPeriod" required>
+                </p>
+                <input type="submit" value="Calculate">
+            </fieldset>
+        </form>
+    </body>
+    <footer>&copy;2026-Dayana</footer>
+</html>
